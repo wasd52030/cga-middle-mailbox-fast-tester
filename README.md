@@ -2,7 +2,9 @@
 
 A small tool used to test the mailbox of the Central Branch of the Coast Guard Administration.
 
-I’d been looking for an excuse to try developing a Tampermonkey script, and since I was also curious about Svelte, it felt like the perfect opportunity. I threw Vite into the mix, and the tech stack came together pretty naturally. I haven’t released the script on platforms like GreasyFork—mostly out of laziness and a few other reasons. 
+I’d been looking for an excuse to try developing a Tampermonkey script, and since I was also curious about Svelte, it felt like the perfect opportunity. I threw Vite into the mix, and the tech stack came together pretty naturally. 
+
+I haven’t released the script on platforms like GreasyFork—mostly out of laziness and a few other reasons. 
 
 The production code lives in the dist folder; just create a new script in Tampermonkey, paste the code, and you’re good to go.
 
